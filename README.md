@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:0f2a3a&height=200&section=header&text=Francis%20Ospino&fontColor=ffffff&fontSize=60&fontAlignY=45&desc=Java%20%C2%B7%20Spring%20Boot%20%C2%B7%20MySQL%20%C2%B7%20Node.js%20%C2%B7%20Angular&descSize=18&descAlignY=72&descColor=5eead4&animation=fadeIn" width="100%" />
+<img src="./banner.svg" width="100%" />
 
 ### Backend Developer · Huancayo 🇵🇪
 
