@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340">
+  <defs>
+    <!-- Fondo: degradado oscuro de izquierda a derecha -->
+    <linearGradient id="fondo" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#05070b"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+    <!-- Linea bajo el nombre: de turquesa a transparente -->
+    <linearGradient id="linea" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5eead4"/>
+      <stop offset="100%" stop-color="#5eead4" stop-opacity="0"/>
+    </linearGradient>
+    <!-- Brillo de neon de la estrella -->
+    <filter id="brillo" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="10" result="difuso"/>
+      <feMerge>
+        <feMergeNode in="difuso"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- 1. Fondo -->
+  <rect width="1200" height="340" fill="url(#fondo)"/>
+
+  <!-- 2. Texto pequeno de arriba -->
+  <text x="90" y="105" fill="#5eead4" font-family="Consolas, 'Courier New', monospace"
+        font-size="22" font-weight="bold" letter-spacing="6">BACKEND DEVELOPER · HUANCAYO, PE</text>
+
+  <!-- 3. Nombre grande -->
+  <text x="86" y="190" fill="#f5f5f5" font-family="'Segoe UI', Helvetica, Arial, sans-serif"
+        font-size="78" font-weight="800">Francis Ospino</text>
+
+  <!-- 4. Linea bajo el nombre -->
+  <rect x="90" y="215" width="300" height="3" rx="1.5" fill="url(#linea)"/>
+
+  <!-- 5. Linea de tecnologias -->
+  <text x="90" y="270" fill="#9ca3af" font-family="Consolas, 'Courier New', monospace"
+        font-size="22">Java · Spring Boot · MySQL · Node.js · Angular</text>
+
+  <!-- 6. Estrella de neon que late -->
+  <path d="M1010 60 Q1022 158 1120 170 Q1022 182 1010 280 Q998 182 900 170 Q998 158 1010 60 Z"
+        fill="#22d3ee" filter="url(#brillo)">
+    <animate attributeName="opacity" values="1;0.55;1" dur="3s" repeatCount="indefinite"/>
+  </path>
+</svg>
